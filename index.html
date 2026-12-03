@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="it" data-site="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Forfettario 2027: soglia 100.000 €, tasse e netto reale — simulatore (85.000/100.000)</title>
+<meta name="description" content="Simulatore del regime forfettario 2027: soglia a 100.000 € per le imposte ma 85.000 € per l'IVA, uscita a 115.000 €, contributi INPS 2026, imposta sostitutiva al 15% o 5% e netto reale in tasca. Gratuito, senza registrazione.">
+<link rel="canonical" href="https://jwrkh0943-ctrl.github.io/it-calc/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-2935953160873995">
+<meta name="theme-color" content="#123a6b">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Forfettario Lab">
+<meta property="og:title" content="Forfettario 2027: soglia 100.000 €, tasse e netto reale">
+<meta property="og:description" content="Ricavi, coefficiente ATECO e gestione INPS: quanto resta davvero, e da quale euro scatta l'IVA.">
+<meta property="og:url" content="https://jwrkh0943-ctrl.github.io/it-calc/">
+<meta property="og:locale" content="it_IT">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123a6b'/%3E%3Ctext x='32' y='45' font-size='30' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EFL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebApplication",
+  "name":"Simulatore regime forfettario 2027",
+  "url":"https://jwrkh0943-ctrl.github.io/it-calc/",
+  "applicationCategory":"FinanceApplication",
+  "operatingSystem":"Qualsiasi browser",
+  "browserRequirements":"Richiede JavaScript",
+  "inLanguage":"it-IT",
+  "isAccessibleForFree":true,
+  "offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
+  "description":"Calcola reddito imponibile forfettario, contributi INPS, imposta sostitutiva, addizionali e netto reale, con le soglie 2027 di 85.000 € (IVA) e 100.000 € (imposte sui redditi).",
+  "featureList":["Soglie 2027: 85.000 € IVA e 100.000 € imposte","Uscita immediata a 115.000 €","Coefficienti di redditività per gruppo ATECO","Gestione separata 26,07%, artigiani e commercianti 2026","Riduzione contributiva del 35%","Netto mensile e pressione fiscale"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"BreadcrumbList",
+  "itemListElement":[
+    {"@type":"ListItem","position":1,"name":"Strumenti fiscali gratuiti","item":"https://jwrkh0943-ctrl.github.io/"},
+    {"@type":"ListItem","position":2,"name":"Forfettario 2027","item":"https://jwrkh0943-ctrl.github.io/it-calc/"}
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Dal 2027 la soglia del forfettario è 100.000 € o 85.000 €?","acceptedAnswer":{"@type":"Answer","text":"Entrambe, su due piani diversi. Il disegno di legge di Bilancio 2027 porta a 100.000 € il limite per accedere e restare nel forfettario ai fini delle imposte sui redditi, delle addizionali e dei contributi agevolati. Ai fini IVA il limite resta 85.000 €, perché la direttiva europea 2020/285 non consente di superarlo senza autorizzazione dell'Unione. Tra 85.001 e 100.000 € si applica quindi l'imposta sostitutiva ma con IVA ordinaria."}},
+    {"@type":"Question","name":"La riforma è già in vigore?","acceptedAnswer":{"@type":"Answer","text":"No. L'articolo 9 del disegno di legge di Bilancio 2027 (atto Camera 3174-bis) è stato approvato dal Consiglio dei ministri il 28 ottobre 2026 e deve essere approvato dal Parlamento entro il 31 dicembre 2026. Dal 3 dicembre la commissione Bilancio vota le modifiche, alcune delle quali riguardano proprio il forfettario. I calcoli di questo simulatore seguono il testo depositato e vanno riverificati sulla legge definitiva."}},
+    {"@type":"Question","name":"Quando si esce dal forfettario nel 2027?","acceptedAnswer":{"@type":"Answer","text":"Ai fini delle imposte sui redditi l'uscita immediata scatta oltre 115.000 € di ricavi o compensi percepiti nell'anno, quindi il regime cessa nello stesso anno. Ai fini IVA il limite resta 100.000 €: l'imposta va applicata dall'operazione che fa superare quella cifra."}},
+    {"@type":"Question","name":"Quanto si paga di contributi INPS nel 2026?","acceptedAnswer":{"@type":"Answer","text":"Il professionista senza cassa versa alla gestione separata il 26,07% del reddito forfettario (24% se già pensionato o assicurato altrove), senza minimo, fino al massimale di 122.295 €. Artigiani e commercianti pagano un fisso sul minimale di 18.808 € (4.521,36 € e 4.611,64 € nel 2026) più il 24% o 24,48% sulla parte eccedente fino a 56.224 €."}},
+    {"@type":"Question","name":"Che cos'è la riduzione contributiva del 35%?","acceptedAnswer":{"@type":"Answer","text":"È una riduzione facoltativa riservata a chi esercita attività d'impresa nel forfettario, quindi iscritti ad artigiani o commercianti. Taglia del 35% sia il contributo fisso sia quello percentuale, ma va chiesta all'INPS e non spetta ai professionisti in gestione separata."}},
+    {"@type":"Question","name":"Il coefficiente di redditività dipende dal codice ATECO?","acceptedAnswer":{"@type":"Answer","text":"Sì. I coefficienti sono nell'allegato 4 della legge 190/2014 e vanno da 40% a 86%. Dal 2025 i codici in uso sono quelli della classificazione ATECO 2025, ma la tabella è ancora scritta con i codici ATECO 2007: il coefficiente si sceglie guardando il codice 2007 corrispondente. Chi ha più attività applica a ciascuna il proprio coefficiente."}},
+    {"@type":"Question","name":"Il forfettario paga l'IRAP?","acceptedAnswer":{"@type":"Answer","text":"No, il regime forfettario è escluso dall'IRAP. Restano dovute l'imposta sostitutiva e le addizionali regionali e comunali, che questo simulatore calcola sull'imponibile."}},
+    {"@type":"Question","name":"I risultati sono la mia dichiarazione?","acceptedAnswer":{"@type":"Answer","text":"No. È una stima per una persona fisica con partita IVA in regime forfettario, senza altre attività, senza crediti d'imposta e con le addizionali inserite a mano. Il calcolo ufficiale dipende dagli acconti versati, dalle detrazioni, dalla cassa professionale e dalla legge di Bilancio definitiva."}}
+  ]
+}
+</script>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">FL</span> Forfettario Lab</a>
+    <nav class="topnav" aria-label="Navigazione principale">
+      <a href="#simulatore">Simulatore</a>
+      <a href="#soglie">Soglie 2027</a>
+      <a href="#contributi">Contributi</a>
+      <a href="#coefficienti">Coefficienti</a>
+      <a href="#perguntas">Domande</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <span class="badge"><span class="dot"></span> Verificato il 3 dicembre 2026 · DDL Bilancio 2027, art. 9 (non definitivo)</span>
+    <h1>Forfettario 2027: la soglia sale a 100.000 €, <em>ma l'IVA resta a 85.000 €</em></h1>
+    <p class="lead">Il disegno di legge di Bilancio 2027 alza il limite del forfettario a 100.000 € solo ai fini delle imposte sui redditi. Tra 85.001 € e 100.000 € resti forfettario sul reddito ma torni al regime IVA ordinario. Questo simulatore calcola imposta sostitutiva, contributi, addizionali e netto reale, e ti dice in quale fascia ti trovi.</p>
+    <div class="stats">
+      <div class="stat"><b>100.000 €</b><span>Nuova soglia per imposte e contributi agevolati (dal 2027, se la manovra è confermata)</span></div>
+      <div class="stat"><b>85.000 €</b><span>Soglia IVA invariata: sopra questa cifra si fattura con IVA ordinaria</span></div>
+      <div class="stat"><b>115.000 €</b><span>Oltre questa cifra si esce dal forfettario nello stesso anno</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="simulatore">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Simulatore</h2>
+      <p class="sub">Calcolo interamente nel browser: nessun dato lascia la pagina, nessuna registrazione.</p>
+    </div>
+
+    <div class="checker-grid">
+      <form class="card" id="form" autocomplete="off">
+        <h3>I tuoi numeri</h3>
+
+        <div class="field">
+          <label for="ricavi">Ricavi o compensi previsti nel 2027 (€)</label>
+          <input type="number" id="ricavi" inputmode="decimal" min="0" max="1000000" step="500" value="70000">
+          <p class="hint" id="ricaviHint">Incassi, non fatturato emesso: nel forfettario conta la cassa.</p>
+        </div>
+
+        <div class="field">
+          <label for="prev">Ricavi 2026, anno precedente (€)</label>
+          <input type="number" id="prev" inputmode="decimal" min="0" max="1000000" step="500" value="70000">
+          <p class="hint">Serve per capire se nel 2027 puoi accedere al regime e se devi applicare l'IVA da subito.</p>
+        </div>
+
+        <div class="field">
+          <label for="group">Gruppo di attività (coefficiente di redditività)</label>
+          <select id="group">
+            <option value="40">40% — commercio, alimentari, alloggio e ristorazione</option>
+            <option value="54">54% — commercio ambulante di altri prodotti</option>
+            <option value="62">62% — intermediari del commercio</option>
+            <option value="67" selected>67% — altre attività (sviluppatore, parrucchiere, trasporto)</option>
+            <option value="78">78% — professioni, sanità, istruzione, servizi finanziari</option>
+            <option value="86">86% — costruzioni e attività immobiliari</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="rate">Aliquota dell'imposta sostitutiva</label>
+          <select id="rate">
+            <option value="0.15" selected>15% — attività già avviata</option>
+            <option value="0.05">5% — nuova attività (primi 5 anni, con i requisiti)</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="gestione">Gestione contributiva</label>
+          <select id="gestione">
+            <option value="separata" selected>Gestione separata 26,07% (professionista senza cassa)</option>
+            <option value="separata24">Gestione separata 24% (pensionato o già assicurato)</option>
+            <option value="artigiani">Artigiani — fisso 4.521,36 € + 24%</option>
+            <option value="commercianti">Commercianti — fisso 4.611,64 € + 24,48%</option>
+            <option value="cassa">Cassa professionale (aliquota da inserire)</option>
+          </select>
+        </div>
+
+        <div class="field" id="cassaField" style="display:none">
+          <label for="cassaPct">Aliquota della cassa professionale (%)</label>
+          <input type="number" id="cassaPct" min="0" max="40" step="0.1" value="10">
+        </div>
+
+        <label class="check" id="riduzioneWrap" style="display:none"><input type="checkbox" id="riduzione"> Ho chiesto la riduzione contributiva del 35% (solo impresa)</label>
+
+        <div class="field">
+          <label for="reg">Addizionale regionale (%)</label>
+          <input type="number" id="reg" min="0" max="5" step="0.01" value="1.23">
+          <p class="hint">Aliquota della tua regione sull'imponibile. Default 1,23%: modificala con quella del tuo domicilio fiscale.</p>
+        </div>
+
+        <div class="field">
+          <label for="com">Addizionale comunale (%)</label>
+          <input type="number" id="com" min="0" max="2" step="0.01" value="0.8">
+          <p class="hint">Molti comuni applicano 0,8% solo sopra una soglia di reddito: se il tuo comune esenta, metti 0.</p>
+        </div>
+
+        <div class="row-actions">
+          <button type="button" class="btn btn-primary" id="calc">Calcola</button>
+          <button type="reset" class="btn btn-quiet" id="reset">Azzera</button>
+        </div>
+        <noscript><p class="hint">Serve JavaScript per eseguire il calcolo.</p></noscript>
+      </form>
+
+      <div class="card result-card" id="resultCard">
+        <div class="res-head">
+          <h3>Risultato</h3>
+          <span class="score" id="statusPill"><b>—</b><span>soglia</span></span>
+        </div>
+
+        <div class="verdict good" id="verdict">
+          <span class="v-label">Netto reale in tasca</span>
+          <strong id="netBig">— €</strong>
+          <span class="v-days" id="netMonth">— €/mese</span>
+        </div>
+        <p class="v-why" id="verdictWhy">Inserisci i ricavi per vedere il calcolo.</p>
+
+        <div class="kpis" style="margin-top:14px">
+          <div><span>Reddito imponibile</span><b id="kReddito">—</b></div>
+          <div><span>Contributi INPS</span><b id="kContributi">—</b></div>
+          <div><span>Imposta sostitutiva</span><b id="kImposta">—</b></div>
+          <div><span>Addizionali</span><b id="kAdd">—</b></div>
+          <div><span>Pressione fiscale</span><b id="kPressione">—</b></div>
+          <div><span>Netto mensile</span><b id="kNet12">—</b></div>
+        </div>
+
+        <p class="mini-h">Come si arriva al netto</p>
+        <ul class="res-list" id="breakdown"></ul>
+        <div class="callout" id="resCaveat" style="margin-top:12px">
+          <span class="ci">i</span>
+          <span>Stima per persona fisica in forfettario, senza altre attività né crediti d'imposta. Non è una dichiarazione dei redditi.</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="card" style="margin-top:18px">
+      <h3>Al contrario: quanto devi fatturare per un netto che vuoi</h3>
+      <p class="small">Inserisci il netto mensile che vuoi portare a casa: il simulatore cerca i ricavi annui necessari con la stessa gestione e lo stesso coefficiente.</p>
+      <div class="row-actions" style="align-items:flex-end">
+        <div class="field" style="margin:0;min-width:180px">
+          <label for="target">Netto mensile desiderato (€)</label>
+          <input type="number" id="target" min="0" max="50000" step="50" value="2000">
+        </div>
+        <button type="button" class="btn btn-ghost" id="reverse">Calcola i ricavi</button>
+        <div class="score" id="reverseOut" style="margin-left:auto"><b>—</b><span>ricavi annui</span></div>
+      </div>
+      <p class="hint" id="reverseNote">Il risultato è arrotondato all'euro superiore e ignora acconti e conguagli.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="soglie">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Le soglie del 2027, una per una</h2>
+      <p class="sub">Testo dell'articolo 9 del disegno di legge di Bilancio 2027 (atto Camera 3174-bis), approvato dal Consiglio dei ministri il 28 ottobre 2026.</p>
+    </div>
+    <div class="card">
+      <div class="tbl-wrap" style="margin-top:0">
+        <table class="srctbl">
+          <thead><tr><th>Ricavi 2027</th><th>Imposte sui redditi</th><th>IVA</th></tr></thead>
+          <tbody>
+            <tr><td>Fino a 85.000 €</td><td>Forfettario, imposta sostitutiva</td><td>Esenzione IVA</td></tr>
+            <tr><td>85.001 € – 100.000 €</td><td>Forfettario, imposta sostitutiva</td><td><b>IVA ordinaria</b> dall'operazione che supera 85.000 €</td></tr>
+            <tr><td>100.001 € – 115.000 €</td><td>Forfettario, imposta sostitutiva</td><td>IVA ordinaria</td></tr>
+            <tr><td>Oltre 115.000 €</td><td><b>Uscita dal forfettario nello stesso anno</b></td><td>IVA ordinaria</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="checklist">
+        <li>L'accesso al 2027 si misura sui ricavi del 2026: chi ha incassato fino a 100.000 € può restare nel forfettario per le imposte, ma se nel 2026 ha superato 85.000 € applica già l'IVA ordinaria.</li>
+        <li>Chi apre la partita IVA durante il 2027 calcola il limite in proporzione ai giorni di attività (importo ÷ 365 × giorni).</li>
+        <li>La soglia di 35.000 € di reddito da lavoro dipendente, che fa perdere l'accesso, vale solo per il 2027: dal 2028 dovrebbe tornare a 30.000 €.</li>
+        <li>L'aliquota resta 15%, oppure 5% per le nuove attività nei primi cinque anni con i requisiti di legge.</li>
+      </ul>
+      <div class="callout warn" style="margin-top:14px">
+        <span class="ci">!</span>
+        <span>Il testo non è definitivo. L'approvazione parlamentare deve arrivare entro il 31 dicembre 2026 e in commissione Bilancio sono state depositate proposte in direzioni opposte, compresa un'IVA forfettaria al 5% sulla quota tra 85.000 e 100.000 €, che richiederebbe però un'autorizzazione dell'Unione europea.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contributi">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Contributi 2026 usati dal calcolatore</h2>
+      <p class="sub">Circolari INPS n. 8 del 3 febbraio 2026 e n. 14 del 9 febbraio 2026.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Gestione separata</h3>
+        <ul class="checklist">
+          <li><b>26,07%</b> del reddito forfettario (25% pensione + 1,07% malattia, maternità e ISCRO); <b>24%</b> per pensionati o già assicurati altrove.</li>
+          <li>Nessun contributo fisso: si paga solo in percentuale, fino al massimale di <b>122.295 €</b>.</li>
+          <li>Il minimale di 18.808 € serve per l'accredito dell'anno intero: con un reddito più basso si accreditano meno mesi.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Artigiani e commercianti</h3>
+        <ul class="checklist">
+          <li>Minimale 2026: <b>18.808 €</b>; contributo fisso <b>4.521,36 €</b> (artigiani) e <b>4.611,64 €</b> (commercianti), maternità inclusa.</li>
+          <li>Sulla parte oltre il minimale: <b>24%</b> / <b>24,48%</b> fino a 56.224 €, un punto in più sopra quella cifra.</li>
+          <li>Riduzione facoltativa del <b>35%</b> su fisso e percentuale, solo su domanda all'INPS: il fisso scende a 2.938,88 € (artigiani) e 2.997,57 € (commercianti).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="margin-top:18px">
+      <h3>Perché i contributi cambiano l'imposta</h3>
+      <p class="prose">I contributi obbligatori versati nell'anno si deducono dal reddito forfettario. L'imposta sostitutiva del 15% (o 5%) si applica quindi su <b>ricavi × coefficiente − contributi</b>, non sul reddito forfettario pieno. È il motivo per cui due partite IVA con gli stessi ricavi ma gestioni diverse pagano imposte diverse: un idraulico al 86% di coefficiente versa più contributi e più imposta di un negozio al 40%.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="coefficienti">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Coefficienti di redditività</h2>
+      <p class="sub">Allegato 4 della legge 190/2014, nel testo sostituito dalla legge 145/2018. I codici in uso dal 2025 sono quelli ATECO 2025, ma la tabella resta scritta con i codici ATECO 2007.</p>
+    </div>
+    <div class="card">
+      <div class="tbl-wrap" style="margin-top:0">
+        <table class="srctbl">
+          <thead><tr><th>Gruppo</th><th>Coefficiente</th><th>Esempi</th></tr></thead>
+          <tbody>
+            <tr><td>Industrie alimentari, commercio, alloggio e ristorazione</td><td>40%</td><td>panificio, negozio di abbigliamento, bar, ristorante</td></tr>
+            <tr><td>Commercio ambulante di altri prodotti</td><td>54%</td><td>ambulante di abbigliamento o casalinghi</td></tr>
+            <tr><td>Intermediari del commercio</td><td>62%</td><td>agente o rappresentante</td></tr>
+            <tr><td>Altre attività economiche</td><td>67%</td><td>sviluppatore software, parrucchiere, estetista, autotrasportatore</td></tr>
+            <tr><td>Professioni, sanità, istruzione, servizi finanziari</td><td>78%</td><td>avvocato, commercialista, ingegnere, traduttore, psicologo</td></tr>
+            <tr><td>Costruzioni e attività immobiliari</td><td>86%</td><td>impresa edile, idraulico, elettricista, agente immobiliare</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small">Un caso che sorprende: lo sviluppatore software (divisione 62) non è al 78% ma al 67%, tra le altre attività. L'agente immobiliare (divisione 68) sta con le costruzioni, all'86%.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="perguntas">
+  <div class="wrap">
+    <div class="sec-head"><h2>Domande frequenti</h2></div>
+    <div class="card faq">
+      <details open>
+        <summary>Dal 2027 la soglia è 100.000 € o 85.000 €?</summary>
+        <p>Tutte e due, su piani diversi: 100.000 € per imposte sui redditi, addizionali e contributi agevolati; 85.000 € per l'IVA. Tra le due cifre resti forfettario sul reddito ma fatturi con IVA ordinaria, con adempimenti e liquidazioni mensili o trimestrali.</p>
+      </details>
+      <details>
+        <summary>La riforma è già legge?</summary>
+        <p>No. È un disegno di legge di Bilancio approvato dal Consiglio dei ministri il 28 ottobre 2026, in esame alla Camera (atto 3174-bis) e da approvare entro il 31 dicembre 2026. Le cifre possono cambiare in Parlamento.</p>
+      </details>
+      <details>
+        <summary>Quando esco dal forfettario nel 2027?</summary>
+        <p>Oltre 115.000 € di ricavi l'uscita è immediata, nello stesso anno, ai fini delle imposte sui redditi. Ai fini IVA il limite di 100.000 € resta: l'imposta si applica dall'operazione che lo supera.</p>
+      </details>
+      <details>
+        <summary>Perché il simulatore chiede anche i ricavi del 2026?</summary>
+        <p>Perché l'accesso al 2027 si misura sull'anno precedente. Se nel 2026 hai superato 85.000 €, nel 2027 fatturi già con IVA ordinaria; se hai superato 100.000 €, non puoi restare nel forfettario per le imposte.</p>
+      </details>
+      <details>
+        <summary>Il 5% vale per tutti i primi cinque anni?</summary>
+        <p>Solo con i requisiti: nuova attività, nessuna attività artistica, professionale o d'impresa nei tre anni precedenti, attività non mera prosecuzione di un rapporto di lavoro. L'aliquota ridotta vale per il periodo d'imposta di inizio e per i quattro successivi.</p>
+      </details>
+      <details>
+        <summary>I contributi sono deducibili anche se li verso l'anno dopo?</summary>
+        <p>Si deducono i contributi effettivamente versati nell'anno. Il saldo e gli acconti seguono le scadenze fiscali, quindi l'ordine temporale dei versamenti può spostare di poco l'imponibile di un anno.</p>
+      </details>
+      <details>
+        <summary>Il calcolo include l'IRAP e le addizionali?</summary>
+        <p>L'IRAP no: il forfettario ne è escluso. Le addizionali regionale e comunale sì, sull'imponibile, con le aliquote che inserisci tu.</p>
+      </details>
+      <details>
+        <summary>Posso usare il risultato per la dichiarazione?</summary>
+        <p>Serve per capire quanto resta e quando conviene passare al regime ordinario, non per compilare il modello Redditi. Acconti, detrazioni, cassa professionale e legge definitiva possono cambiare il risultato.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="card">
+      <h3 style="margin-bottom:8px">Fonti e data di verifica</h3>
+      <p class="small">Riferimenti consultati il 3 dicembre 2026.</p>
+      <ul class="checklist" style="margin-top:10px">
+        <li><b>Disegno di legge di Bilancio 2027, art. 9</b> — atto Camera 3174-bis, approvato dal Consiglio dei ministri il 28 ottobre 2026: soglie 85.000/100.000/115.000 €, soglia 35.000 € per il lavoro dipendente nel solo 2027.</li>
+        <li><b>D.Lgs. 19 giugno 2026, n. 117</b> — nuovo Testo unico delle imposte sui redditi, in vigore dal 1° gennaio 2027: il forfettario passa agli articoli 232-243.</li>
+        <li><b>Legge 23 dicembre 2014, n. 190</b>, allegato 4 — coefficienti di redditività; articolo 1, commi 54-89 — disciplina del regime fino al 2026.</li>
+        <li><b>INPS, circolare n. 8 del 3 febbraio 2026</b> — gestione separata 2026: 26,07% (24% per pensionati o già assicurati), massimale 122.295 €.</li>
+        <li><b>INPS, circolare n. 14 del 9 febbraio 2026</b> — minimale 18.808 €, contributi fissi artigiani 4.521,36 € e commercianti 4.611,64 €, aliquote 24%/24,48%, riduzione del 35%.</li>
+        <li><b>Direttiva UE 2020/285 e decisione 2023/664</b> — limite di 85.000 € per la franchigia IVA delle piccole imprese.</li>
+      </ul>
+      <p class="legal">Questo sito non fornisce consulenza fiscale. I calcoli sono indicativi e non sostituiscono il parere del commercialista né la dichiarazione dei redditi.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Forfettario Lab</h4>
+        <ul>
+          <li><a href="#simulatore">Simulatore forfettario 2027</a></li>
+          <li><a href="#soglie">Soglie 85.000 / 100.000 €</a></li>
+          <li><a href="#contributi">Contributi INPS 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Altri strumenti gratuiti</h4>
+        <ul>
+          <li><a href="https://jwrkh0943-ctrl.github.io/pt-calc/">Portugal · IRS Jovem 2026</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/fr-calc/">France · Chiffre Lab</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/de-rechner/">Deutschland · Kleinunternehmer</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/es-calc/">España · autónomos</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/pl-ksef/">Polska · KSeF 2.0</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Portale</h4>
+        <ul>
+          <li><a href="https://jwrkh0943-ctrl.github.io/">Tutti gli strumenti</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/b2b-calc/">B2B calculators</a></li>
+          <li><a href="https://jwrkh0943-ctrl.github.io/taxcheck-kr/">세금체크 KR</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-note">Strumento gratuito, senza registrazione e senza invio di dati. Stime per il regime forfettario italiano; non sostituiscono la dichiarazione dei redditi.</p>
+  </div>
+</footer>
+
+<script id="engine">
+/*IT-ENGINE-START*/
+var ITF = (function () {
+  'use strict';
+
+  var MINIMALE = 18808;            /* reddito minimale artigiani/commercianti 2026 */
+  var FISSO_ART = 4521.36;
+  var FISSO_COM = 4611.64;
+  var FASCIA1 = 56224;             /* prima fascia retribuzione pensionabile 2026 */
+  var MASSIMALE = 122295;
+  var SEPARATA = 0.2607;
+  var SEPARATA24 = 0.24;
+
+  function r2(x) { return Math.round((x + Number.EPSILON) * 100) / 100; }
+
+  function contributi(reddito, o) {
+    var g = o.gestione || 'separata';
+    var c = 0;
+    if (g === 'separata') {
+      c = Math.min(Math.max(0, reddito), MASSIMALE) * SEPARATA;
+    } else if (g === 'separata24') {
+      c = Math.min(Math.max(0, reddito), MASSIMALE) * SEPARATA24;
+    } else if (g === 'cassa') {
+      c = Math.max(0, reddito) * (Math.max(0, Number(o.cassaPct) || 0) / 100);
+    } else {
+      var fisso = g === 'commercianti' ? FISSO_COM : FISSO_ART;
+      var base1 = g === 'commercianti' ? 0.2448 : 0.24;
+      var base2 = g === 'commercianti' ? 0.2548 : 0.25;
+      var r = Math.min(Math.max(0, reddito), MASSIMALE);
+      c = fisso;
+      if (r > MINIMALE) c += (Math.min(r, FASCIA1) - MINIMALE) * base1;
+      if (r > FASCIA1) c += (r - FASCIA1) * base2;
+      if (o.riduzione) c *= 0.65;
+    }
+    return c;
+  }
+
+  function soglia(ricaviPrev, ricaviAnno) {
+    /* ricaviPrev = anno precedente (accesso), ricaviAnno = anno del calcolo (uscita) */
+    var p = Number(ricaviPrev) || 0;
+    var a = Number(ricaviAnno) || 0;
+    if (p > 100000 || a > 115000) {
+      return { level: 'fuori', label: 'Fuori dal forfettario', iva: true,
+        note: p > 100000
+          ? 'Con più di 100.000 € nel 2026 non puoi accedere al forfettario nel 2027.'
+          : 'Oltre 115.000 € nel 2027 esci dal forfettario nello stesso anno.' };
+    }
+    if (a > 100000) {
+      return { level: 'over100', label: 'Forfettario ma IVA ordinaria', iva: true,
+        note: 'Tra 100.001 € e 115.000 € resti forfettario sulle imposte, ma l’IVA è ordinaria dall’operazione che ha superato 100.000 €.' };
+    }
+    if (p > 85000 || a > 85000) {
+      return { level: 'iva', label: 'Forfettario + IVA ordinaria', iva: true,
+        note: 'Tra 85.001 € e 100.000 € l’imposta sostitutiva resta, ma l’IVA è ordinaria: fattura con IVA, registra e liquida.' };
+    }
+    return { level: 'ok', label: 'Forfettario con esenzione IVA', iva: false,
+      note: 'Sotto 85.000 € restano sia il forfettario sia l’esenzione IVA.' };
+  }
+
+  function compute(o) {
+    var ricavi = Math.max(0, Number(o.ricavi) || 0);
+    var coeff = (Number(o.coeff) || 67) / 100;
+    var reddito = ricavi * coeff;
+    var contrib = contributi(reddito, o);
+    var imponibile = Math.max(0, reddito - contrib);
+    var rate = o.rate === 0.05 ? 0.05 : 0.15;
+    var imposta = imponibile * rate;
+    var addReg = imponibile * (Math.max(0, Number(o.reg) || 0) / 100);
+    var addCom = imponibile * (Math.max(0, Number(o.com) || 0) / 100);
+    var add = addReg + addCom;
+    var totale = contrib + imposta + add;
+    var netto = ricavi - totale;
+    var s = soglia(o.prev, ricavi);
+
+    return {
+      ricavi: r2(ricavi), coeff: coeff, reddito: r2(reddito),
+      contributi: r2(contrib), imponibile: r2(imponibile),
+      imposta: r2(imposta), addReg: r2(addReg), addCom: r2(addCom), add: r2(add),
+      totale: r2(totale), netto: r2(netto), netto12: r2(netto / 12),
+      pressione: ricavi > 0 ? totale / ricavi : 0,
+      aliquotaEff: ricavi > 0 ? imposta / ricavi : 0,
+      soglia: s
+    };
+  }
+
+  /* ricerca binaria dei ricavi che producono il netto mensile voluto */
+  function ricaviPerNetto(target, o) {
+    var lo = 0, hi = 400000, mid = 0;
+    for (var i = 0; i < 80; i++) {
+      mid = (lo + hi) / 2;
+      var t = compute({ ricavi: mid, prev: o.prev, coeff: o.coeff, rate: o.rate, gestione: o.gestione, cassaPct: o.cassaPct, riduzione: o.riduzione, reg: o.reg, com: o.com });
+      if (t.netto12 < target) lo = mid; else hi = mid;
+    }
+    return Math.ceil(hi);
+  }
+
+  return {
+    MINIMALE: MINIMALE, contributi: contributi, soglia: soglia,
+    compute: compute, ricaviPerNetto: ricaviPerNetto, r2: r2
+  };
+})();
+/*IT-ENGINE-END*/
+</script>
+
+<script>
+(function () {
+  'use strict';
+  var $ = function (id) { return document.getElementById(id); };
+  var euro = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 2 });
+  var euro0 = new Intl.NumberFormat('it-IT', { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 });
+  var pctFmt = new Intl.NumberFormat('it-IT', { style: 'percent', maximumFractionDigits: 1 });
+
+  function read() {
+    return {
+      ricavi: parseFloat($('ricavi').value) || 0,
+      prev: parseFloat($('prev').value) || 0,
+      coeff: parseFloat($('group').value) || 67,
+      rate: parseFloat($('rate').value) || 0.15,
+      gestione: $('gestione').value,
+      cassaPct: parseFloat($('cassaPct').value) || 0,
+      riduzione: $('riduzione').checked,
+      reg: parseFloat($('reg').value) || 0,
+      com: parseFloat($('com').value) || 0
+    };
+  }
+
+  function row(label, value, cls) {
+    var li = document.createElement('li');
+    li.className = 'res-item ' + (cls || 'ok');
+    li.innerHTML = '<span class="ri">' + (cls === 'warn' ? '!' : '✓') + '</span><div><b>' + label + '</b><span>' + value + '</span></div>';
+    return li;
+  }
+
+  function render() {
+    var o = read();
+    var r = ITF.compute(o);
+
+    $('statusPill').innerHTML = '<b>' + r.soglia.label + '</b><span>' + (r.soglia.iva ? 'IVA ordinaria' : 'esenzione IVA') + '</span>';
+    $('netBig').textContent = euro.format(r.netto);
+    $('netMonth').textContent = euro.format(r.netto12) + '/mese';
+    $('kReddito').textContent = euro0.format(r.reddito);
+    $('kContributi').textContent = euro0.format(r.contributi);
+    $('kImposta').textContent = euro0.format(r.imposta);
+    $('kAdd').textContent = euro0.format(r.add);
+    $('kPressione').textContent = pctFmt.format(r.pressione);
+    $('kNet12').textContent = euro0.format(r.netto12);
+
+    var v = $('verdict');
+    v.className = 'verdict ' + (r.soglia.level === 'ok' ? 'good' : (r.soglia.level === 'fuori' ? 'err' : 'warn'));
+    $('verdictWhy').textContent = r.soglia.note + (r.netto < 0 ? ' Attenzione: con questi ricavi i contributi fissi superano l’incasso, il netto è negativo.' : '');
+
+    var list = $('breakdown');
+    list.innerHTML = '';
+    list.appendChild(row('Reddito forfettario', euro.format(r.reddito) + ' = ' + euro.format(r.ricavi) + ' × ' + Math.round(r.coeff * 100) + '%'));
+    list.appendChild(row('Contributi', euro.format(r.contributi) + ' dedotti dal reddito'));
+    list.appendChild(row('Imponibile fiscale', euro.format(r.imponibile) + ' = reddito − contributi'));
+    list.appendChild(row('Imposta sostitutiva', euro.format(r.imposta) + ' · ' + (o.rate === 0.05 ? '5%' : '15%') + ' dell’imponibile'));
+    list.appendChild(row('Addizionali', euro.format(r.addReg) + ' regionale + ' + euro.format(r.addCom) + ' comunale'));
+    list.appendChild(row('Totale trattenute', euro.format(r.totale) + ' · ' + pctFmt.format(r.pressione) + ' dei ricavi'));
+    if (r.soglia.iva) {
+      list.appendChild(row('IVA', 'ordinaria: aggiungi l’IVA in fattura e liquida quella su acquisti e vendite', 'warn'));
+    } else {
+      list.appendChild(row('IVA', 'esente ai sensi del regime forfettario (fino a 85.000 €)'));
+    }
+
+    var m = r.ricavi / 12;
+    $('ricaviHint').textContent = 'Circa ' + euro.format(m) + ' al mese, incassati. Nel forfettario conta la cassa, non la fattura emessa.';
+  }
+
+  function reverse() {
+    var o = read();
+    var target = parseFloat($('target').value) || 0;
+    var n = ITF.ricaviPerNetto(target, o);
+    $('reverseOut').innerHTML = '<b>' + euro0.format(n) + '</b><span>ricavi annui</span>';
+    var c = ITF.compute({ ricavi: n, prev: o.prev, coeff: o.coeff, rate: o.rate, gestione: o.gestione, cassaPct: o.cassaPct, riduzione: o.riduzione, reg: o.reg, com: o.com });
+    $('reverseNote').textContent = 'Con ' + euro0.format(n) + ' di ricavi il netto mensile è ' + euro.format(c.netto12) + '. Calcolo arrotondato all’euro superiore, senza acconti e conguagli.';
+  }
+
+  function toggleGestione() {
+    var g = $('gestione').value;
+    $('cassaField').style.display = g === 'cassa' ? '' : 'none';
+    $('riduzioneWrap').style.display = (g === 'artigiani' || g === 'commercianti') ? '' : 'none';
+    render();
+  }
+
+  ['ricavi', 'prev', 'group', 'rate', 'gestione', 'cassaPct', 'riduzione', 'reg', 'com'].forEach(function (id) {
+    $(id).addEventListener('input', render);
+    $(id).addEventListener('change', render);
+  });
+  $('gestione').addEventListener('change', toggleGestione);
+  $('calc').addEventListener('click', render);
+  $('reverse').addEventListener('click', reverse);
+  $('form').addEventListener('reset', function () { setTimeout(function () { toggleGestione(); }, 0); });
+
+  try {
+    var qs = new URLSearchParams(location.search);
+    if (qs.get('ricavi')) $('ricavi').value = qs.get('ricavi');
+    if (qs.get('prev')) $('prev').value = qs.get('prev');
+    if (qs.get('group')) $('group').value = qs.get('group');
+    if (qs.get('gestione')) $('gestione').value = qs.get('gestione');
+  } catch (e) {}
+
+  toggleGestione();
+  reverse();
+})();
+</script>
+
+<script async src="https://jwrkh0943-ctrl.github.io/ga4.js"></script>
+<script src="https://jwrkh0943-ctrl.github.io/report-share.js" data-lang="it" data-report-title="Forfettario 2027 — risultato" data-report-target="#resultCard" data-cta-href="https://jwrkh0943-ctrl.github.io/it-calc/#soglie" data-cta-label="Vedi le soglie 2027" data-cta-note="85.000 / 100.000 / 115.000 €"></script>
+</body>
+</html>
