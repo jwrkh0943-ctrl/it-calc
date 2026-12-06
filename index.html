@@ -82,6 +82,8 @@
   <div class="wrap">
     <span class="badge"><span class="dot"></span> Verificato il 3 dicembre 2026 · DDL Bilancio 2027, art. 9 (non definitivo)</span>
     <h1>Forfettario 2027: la soglia sale a 100.000 €, <em>ma l'IVA resta a 85.000 €</em></h1>
+<div class="rc-local-badge" role="note" style="display:inline-flex;flex-wrap:wrap;align-items:center;gap:4px 8px;max-width:100%;margin:12px 0 0;padding:7px 13px;border:1px solid rgba(128,128,128,.35);border-radius:14px;background:rgba(128,128,128,.10);color:inherit;font-size:12.5px;line-height:1.5;font-weight:600;letter-spacing:.005em;white-space:normal">🔒 100% nel browser · Nessuna registrazione · I tuoi dati non vengono inviati</div>
+
     <p class="lead">Il disegno di legge di Bilancio 2027 alza il limite del forfettario a 100.000 € solo ai fini delle imposte sui redditi. Tra 85.001 € e 100.000 € resti forfettario sul reddito ma torni al regime IVA ordinario. Questo simulatore calcola imposta sostitutiva, contributi, addizionali e netto reale, e ti dice in quale fascia ti trovi.</p>
     <div class="stats">
       <div class="stat"><b>100.000 €</b><span>Nuova soglia per imposte e contributi agevolati (dal 2027, se la manovra è confermata)</span></div>
@@ -365,6 +367,11 @@
 </section>
 </main>
 
+
+<section class="section rc-method" id="rc-method">
+  <h2>Come si calcola e cosa non comprende</h2>
+  <p><b>Imposta sostitutiva = ricavi × coefficiente di redditività × aliquota</b> (15%, oppure 5% per i primi cinque anni), al netto dei contributi versati. Il simulatore confronta la soglia IVA di 85.000 € con quella delle imposte a 100.000 € e l'uscita dal regime a 115.000 €.</p><ul><li>Il coefficiente di redditività dipende dal codice ATECO: qui si usa quello della categoria che selezioni.</li><li>I contributi INPS a gestione separata sono calcolati con l'aliquota 2026 e la riduzione per i nuovi iscritti, dove applicabile.</li><li>Non sono inclusi acconti, addizionali regionali e comunali, cassa previdenziale professionale né altre imposte: il netto in tasca è una stima.</li><li>Superare le soglie ha effetti diversi su IVA e imposte: verifica la data di superamento e il comportamento da tenere con il tuo consulente.</li></ul>
+</section>
 <footer class="site-footer">
   <div class="wrap">
     <div class="foot-grid">
@@ -609,5 +616,7 @@ var ITF = (function () {
 
 <script async src="https://rulecalc.io/ga4.js"></script>
 <script src="https://rulecalc.io/report-share.js" data-lang="it" data-report-title="Forfettario 2027 — risultato" data-report-target="#resultCard" data-cta-href="https://rulecalc.io/it-calc/#soglie" data-cta-label="Vedi le soglie 2027" data-cta-note="85.000 / 100.000 / 115.000 €"></script>
+
+<script src="https://rulecalc.io/url-state.js" defer></script>
 </body>
 </html>
