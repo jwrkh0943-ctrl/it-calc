@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Forfettario 2027: soglie, contributi e netto reale (guida alle nuove regole)</title>
+<meta name="description" content="Dal 2027 il forfettario passa dagli articoli 232-243 del nuovo TUIR: soglia a 100.000 € per le imposte, 85.000 € per l&#x27;IVA, uscita immediata a 115.000 €. Come si calcolano coefficiente, contributi INPS 2026, imposta sostitutiva e addizionali, e cosa non è ancora legge.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#123a6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123a6b'/%3E%3Ctext x='32' y='45' font-size='30' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EFL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* guide pages: minimal additions, safe on every subsite */
+.g-hero{padding:34px 0 6px}
+.g-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.18;letter-spacing:-.02em;margin:.28em 0 .4em}
+.g-hero .lede{font-size:17px;line-height:1.62;max-width:62ch}
+.g-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.g-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55;display:inline-block}
+.g-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.g-nav a{display:inline-block;font-size:13px;font-weight:650;text-decoration:none;border:1px solid rgba(128,128,128,.4);border-radius:999px;padding:7px 13px;color:inherit}
+.g-nav a[aria-current="page"]{background:rgba(128,128,128,.14);font-weight:800}
+.g-sec{padding:26px 0 8px;border-top:1px solid rgba(128,128,128,.22);margin-top:26px}
+.g-sec h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 .5em}
+.g-sec h3{font-size:17.5px;margin:1.5em 0 .4em}
+.g-sec p,.g-sec li{line-height:1.72;font-size:16px}
+.g-sec p{margin:.7em 0}
+.g-prose{max-width:74ch}
+.g-tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.g-tbl th,.g-tbl td{border:1px solid rgba(128,128,128,.32);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+.g-tbl th{background:rgba(128,128,128,.10);font-weight:750}
+.g-tbl td.r,.g-tbl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.g-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.g-note{border-left:4px solid currentColor;background:rgba(128,128,128,.07);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.65}
+.g-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.g-kv>div{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 14px}
+.g-kv .t{font-size:11.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.g-kv .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.g-kv .n{font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.45}
+.g-faq detail,.g-faq details{border-bottom:1px solid rgba(128,128,128,.25);padding:12px 0}
+.g-faq summary{font-weight:700;cursor:pointer;font-size:16px;line-height:1.45}
+.g-faq details p{margin:.55em 0 0;font-size:15.5px;line-height:1.68}
+.g-src{list-style:none;padding:0;margin:12px 0}
+.g-src li{padding:9px 0 9px 0;border-bottom:1px dashed rgba(128,128,128,.3);font-size:14.5px;line-height:1.6}
+.g-src a{word-break:break-word}
+.g-small{font-size:13px;line-height:1.6;opacity:.82}
+.g-cta{display:inline-block;margin:6px 8px 0 0;padding:11px 18px;border-radius:999px;background:currentColor;text-decoration:none;font-weight:750;font-size:15px}
+.g-cta span{color:#fff;mix-blend-mode:normal}
+.g-step{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+.g-step>li{position:relative;padding:0 0 14px 42px;counter-increment:s;font-size:15.5px;line-height:1.65}
+.g-step>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(128,128,128,.16);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
+</style>
+</head>
+<body>
+
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">FL</span> Forfettario Lab</a>
+    <nav class="topnav" aria-label="Navigazione principale">
+      <a href="./#simulatore">Simulatore</a>
+      <a href="./#soglie">Soglie 2027</a>
+      <a href="./#contributi">Contributi</a>
+      <a href="./#coefficienti">Coefficienti</a>
+      <a href="./#perguntas">Domande</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+<section class="g-hero">
+  <span class="g-eyebrow"><span class="dot"></span>Italia · Verificato il 7 dicembre 2026</span>
+  <h1>Forfettario 2027: soglie, contributi e netto reale</h1>
+  <p class="lede">Dal 1° gennaio 2027 il regime forfettario non sta più nella legge 190/2014 ma negli articoli 232-243 del nuovo Testo unico delle imposte sui redditi. Con il disegno di legge di bilancio 2027 la soglia per le imposte sale a 100.000 euro, quella IVA resta a 85.000, e l'uscita immediata si sposta a 115.000. Ma il disegno di legge è ancora in Parlamento: qui separiamo ciò che è già norma da ciò che è solo una proposta.</p>
+  <nav class="g-nav" aria-label="Pagine della guida">
+    <a href="./">Simulatore</a>
+    <a href="./forfettario-2027-guida.html" aria-current="page">Guida</a>
+    <a href="./forfettario-2027-esempi.html">Esempi calcolati</a>
+    <a href="./forfettario-2027-domande.html">Domande</a>
+  </nav>
+</section>
+
+<section class="g-sec g-prose" id="cosa-e-legge">
+  <h2>Prima cosa: cosa è già legge e cosa no</h2>
+  <p>Il <b>d.lgs. 19 giugno 2026, n. 117</b> approva il nuovo Testo unico delle imposte sui redditi e si applica dal 1° gennaio 2027. Da quella data abroga i commi da 54 a 89 dell'art. 1 della legge 190/2014: il forfettario cambia casa, non fisionomia. Coefficienti, imposta sostitutiva al 15% (o 5% per le nuove attività), deduzione dei contributi e addizionali restano quelli di oggi. Anche i coefficienti di redditività restano quelli dell'allegato D del nuovo TUIR, individuati però ancora attraverso il codice ATECO 2007, in attesa dei nuovi coefficienti costruiti sull'ATECO 2025.</p>
+  <p>Il <b>disegno di legge di bilancio 2027</b> (A.C. 3174, presentato il 30 ottobre 2026, stralciato in 3174-bis e in esame in Commissione da metà novembre) interviene invece sulle soglie, con l'art. 9. Alle soglie attuali — 85.000 euro di ricavi per accedere e per restare, 100.000 euro di incassi per uscire subito — il disegno di legge affianca un doppio binario. Alla data di questa pagina il testo non è ancora legge: le soglie del 2027 vanno lette come <b>previsione</b>, non come certezza.</p>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Regola</th><th class="r">2026 (L. 190/2014)</th><th class="r">2027 senza manovra</th><th class="r">2027 con il DDL</th></tr></thead>
+    <tbody>
+      <tr><td>Accesso e permanenza, imposte sui redditi</td><td class="r">85.000 €</td><td class="r">85.000 €</td><td class="r">100.000 €</td></tr>
+      <tr><td>Accesso e permanenza, IVA</td><td class="r">85.000 €</td><td class="r">85.000 €</td><td class="r">85.000 €</td></tr>
+      <tr><td>Uscita nello stesso anno, imposte</td><td class="r">oltre 100.000 €</td><td class="r">oltre 100.000 €</td><td class="r">oltre 115.000 €</td></tr>
+      <tr><td>Uscita nello stesso anno, IVA</td><td class="r">oltre 100.000 €</td><td class="r">oltre 100.000 €</td><td class="r">oltre 100.000 €</td></tr>
+    </tbody>
+  </table></div>
+  <p>Il doppio binario è la parte che genera più confusione, e vale la pena dirla in modo diretto: chi nel 2026 incassa tra 85.001 e 100.000 euro può restare forfettario sulle imposte nel 2027, ma secondo la relazione tecnica del Governo deve applicare l'IVA in fattura come un contribuente ordinario. La ragione è che la soglia IVA è vincolata alla direttiva 2006/112/CE e resta a 85.000 euro in attesa dell'autorizzazione europea. Il simulatore di questa pagina segnala esattamente questo stato: "Forfettario + IVA ordinaria".</p>
+</section>
+
+<section class="g-sec g-prose" id="coefficiente">
+  <h2>Il coefficiente di redditività decide più della soglia</h2>
+  <p>Il forfettario non sottrae costi: applica ai ricavi <b>incassati</b> una percentuale fissa. Il reddito così ottenuto, meno i contributi previdenziali versati, è la base dell'imposta sostitutiva. La tabella dell'allegato 4 della legge 190/2014 — dal 2027 allegato D del nuovo TUIR — ha nove gruppi:</p>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Gruppo</th><th class="r">Coefficiente</th></tr></thead>
+    <tbody>
+      <tr><td>Industrie alimentari; commercio all'ingrosso e al dettaglio; commercio ambulante alimentare; alloggio e ristorazione</td><td class="r">40%</td></tr>
+      <tr><td>Commercio ambulante di altri prodotti</td><td class="r">54%</td></tr>
+      <tr><td>Intermediari del commercio</td><td class="r">62%</td></tr>
+      <tr><td>Altre attività economiche (comprese consulenza informatica, trasporti, servizi alle imprese)</td><td class="r">67%</td></tr>
+      <tr><td>Attività professionali, scientifiche, tecniche, sanitarie, istruzione, servizi finanziari e assicurativi</td><td class="r">78%</td></tr>
+      <tr><td>Costruzioni e attività immobiliari</td><td class="r">86%</td></tr>
+    </tbody>
+  </table></div>
+  <p>Due errori ricorrenti. Il primo: scegliere il coefficiente più basso. Il coefficiente dipende dall'attività effettivamente svolta e dal gruppo ATECO 2007 corrispondente, non dalla convenienza; la consulenza informatica (divisione 62) sta al 67%, non al 78%, mentre un consulente del lavoro o un ingegnere sta al 78%. Il secondo: credere che conti la fattura emessa. Conta l'<b>incasso</b>. Una fattura emessa a dicembre e pagata a febbraio sposta i ricavi, e quindi il reddito, di un anno.</p>
+</section>
+
+<section class="g-sec g-prose" id="contributi">
+  <h2>I contributi: la differenza tra 26,07% e un contributo fisso</h2>
+  <p>È la voce che cambia di più da persona a persona, e non dipende dal forfettario ma dalla gestione previdenziale.</p>
+  <div class="g-kv">
+    <div><div class="t">Gestione separata</div><div class="v">26,07%</div><div class="n">Professionisti senza cassa, 2026: 25% IVS + 0,72% + 0,35% ISCRO. Al 24% per pensionati e già assicurati altrove</div></div>
+    <div><div class="t">Artigiani</div><div class="v">24% / 25%</div><div class="n">Contributo fisso 4.521,36 €, poi 24% fino a 56.224 € e 25% oltre</div></div>
+    <div><div class="t">Commercianti</div><div class="v">24,48% / 25,48%</div><div class="n">Contributo fisso 4.611,64 €, poi le due aliquote per scaglione</div></div>
+    <div><div class="t">Minimale e massimale</div><div class="v">18.808 € / 122.295 €</div><div class="n">Reddito minimo per l'accredito dell'anno e tetto contributivo 2026</div></div>
+  </div>
+  <p>I numeri sono quelli delle circolari INPS n. 8 e n. 14 del febbraio 2026. Per artigiani e commercianti il contributo è dovuto anche se il reddito è zero, perché c'è una quota fissa sul minimale: è il motivo per cui un artigiano con 15.000 euro di ricavi può chiudere l'anno in perdita e un professionista in gestione separata no. La riduzione del 35% riservata alle nuove attività — quella che il simulatore attiva con la casella "riduzione contributiva" — si applica proprio sulla contribuzione artigiani e commercianti dei primi tre anni.</p>
+</section>
+
+<section class="g-sec g-prose" id="imposta">
+  <h2>Imposta sostitutiva, addizionali e acconti</h2>
+  <p>L'imposta sostitutiva è del <b>15%</b> sull'imponibile, ridotta al <b>5%</b> per l'anno di inizio attività e i quattro successivi, se ricorrono le condizioni di legge (nuova attività, senza esercizio di altra attività nei periodi precedenti, entro i limiti di reddito da lavoro dipendente). Sul forfettario si pagano anche le <b>addizionali regionale e comunale</b>, calcolate sullo stesso imponibile: il simulatore usa 1,23% e 0,8% come valori di partenza, modificabili perché cambiano da regione a comune.</p>
+  <p>Il versamento è in due acconti e un saldo: il primo acconto a giugno, il secondo a novembre, il saldo a giugno dell'anno successivo, con il meccanismo del 50% ciascuno per i ricavi fino a 120.000 euro. Chi inizia l'attività non versa acconti nel primo anno. È un dettaglio che il simulatore non modella — il netto che vedi è quello "a regime", senza acconti e conguagli — e che pesa sul primo anno di chi apre la partita IVA a fine anno.</p>
+</section>
+
+<section class="g-sec g-prose" id="iva">
+  <h2>Quando scatta l'IVA, e da quale fattura</h2>
+  <p>Fino a 85.000 euro di incassi il forfettario è esente IVA: non addebita l'imposta in fattura e non la detrae sugli acquisti. Il passaggio alle regole ordinarie non è sempre "dal 1° gennaio successivo": se nel corso dell'anno si superano i 100.000 euro, l'IVA è dovuta dalle operazioni che determinano lo sforamento, come chiarito dalla circolare dell'Agenzia delle Entrate n. 32/E del 5 dicembre 2023. Con il doppio binario del disegno di legge di bilancio, tra 100.000 e 115.000 euro si resta forfettari sul reddito ma si è già fuori dall'esonero IVA.</p>
+  <div class="g-note"><b>Il caso che nessuno spiega.</b> Chi nel 2026 incassa 90.000 euro e nel 2027 resta sotto i 100.000 paga l'imposta sostitutiva ma applica l'IVA per tutto il 2027, perché la soglia IVA del 2027 si verifica sugli incassi del 2026. Il netto in tasca non cambia molto — l'IVA è neutra per chi la addebita e la detrae — ma cambiano gli adempimenti: liquidazioni periodiche, dichiarazione IVA, registri.</div>
+</section>
+
+<section class="g-sec g-prose" id="link">
+  <h2>Fai la tua simulazione</h2>
+  <p>Il <a href="./">simulatore</a> chiede ricavi, coefficiente, gestione previdenziale e aliquota, e restituisce reddito forfettario, contributi, imposta, addizionali, netto mensile e pressione fiscale complessiva. Segnala anche lo stato rispetto alle soglie: esenzione IVA, forfettario con IVA ordinaria, oppure fuori dal regime. Gli <a href="./forfettario-2027-esempi.html">esempi calcolati</a> mostrano tre casi reali riga per riga, e le <a href="./forfettario-2027-domande.html">domande frequenti</a> coprono i dubbi che restano.</p>
+</section>
+
+<section class="g-sec g-prose" id="fonti">
+  <h2>Fonti</h2>
+  <ul class="g-src">
+    <li><a href="https://www.normattiva.it/eli/id/2026/07/03/26G00131/CONSOLIDATED" rel="noopener">Normattiva — d.lgs. 19 giugno 2026, n. 117, Testo unico delle imposte sui redditi</a>: allegato con gli articoli 232-243 sul forfettario e l'allegato D dei coefficienti.</li>
+    <li><a href="https://www.camera.it/leg19/126?idDocumento=3174-bis" rel="noopener">Camera dei deputati — A.C. 3174-bis, disegno di legge di bilancio 2027</a>: stato dell'iter, testo stralciato il 4 novembre 2026 e in esame in Commissione.</li>
+    <li><a href="https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15153/Allegati/16573_Circolare-numero-8-del-03-02-2026.pdf" rel="noopener">INPS — Circolare n. 8 del 3 febbraio 2026 (PDF)</a>: gestione separata 2026, aliquota 26,07% e 24%, minimale 18.808 €, massimale 122.295 €.</li>
+    <li><a href="https://www.inps.it/content/dam/inps-site/it/scorporati/circolari-e-messaggi/2026/02/Circolare_15162/Allegati/16561_Circolare-numero-14-del-09-02-2026.pdf" rel="noopener">INPS — Circolare n. 14 del 9 febbraio 2026 (PDF)</a>: artigiani e commercianti, contributi fissi 4.521,36 € e 4.611,64 €, aliquote per scaglione, minimale e massimale.</li>
+    <li><a href="https://www.gazzettaufficiale.it/eli/id/2026/07/03/26G00131/SG" rel="noopener">Gazzetta Ufficiale n. 152 del 3 luglio 2026</a>: pubblicazione del d.lgs. 117/2026 in vigore dal 4 luglio 2026.</li>
+  </ul>
+  <p class="g-small">Pagina informativa, non consulenza fiscale. Le soglie del 2027 dipendono dall'approvazione del disegno di legge di bilancio: verifica il testo definitivo prima di decidere. Dati verificati il 7 dicembre 2026.</p>
+</section>
+</div>
+</main>
+
+
+
+<section class="section rc-method" id="rc-method">
+  <h2>Come si calcola e cosa non comprende</h2>
+  <p><b>Imposta sostitutiva = ricavi × coefficiente di redditività × aliquota</b> (15%, oppure 5% per i primi cinque anni), al netto dei contributi versati. Il simulatore confronta la soglia IVA di 85.000 € con quella delle imposte a 100.000 € e l'uscita dal regime a 115.000 €.</p><ul><li>Il coefficiente di redditività dipende dal codice ATECO: qui si usa quello della categoria che selezioni.</li><li>I contributi INPS a gestione separata sono calcolati con l'aliquota 2026 e la riduzione per i nuovi iscritti, dove applicabile.</li><li>Non sono inclusi acconti, addizionali regionali e comunali, cassa previdenziale professionale né altre imposte: il netto in tasca è una stima.</li><li>Superare le soglie ha effetti diversi su IVA e imposte: verifica la data di superamento e il comportamento da tenere con il tuo consulente.</li></ul>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Forfettario Lab</h4>
+        <ul>
+          <li><a href="#simulatore">Simulatore forfettario 2027</a></li>
+          <li><a href="#soglie">Soglie 85.000 / 100.000 €</a></li>
+          <li><a href="#contributi">Contributi INPS 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Altri strumenti gratuiti</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/pt-calc/">Portugal · IRS Jovem 2026</a></li>
+          <li><a href="https://rulecalc.io/fr-calc/">France · Chiffre Lab</a></li>
+          <li><a href="https://rulecalc.io/de-rechner/">Deutschland · Kleinunternehmer</a></li>
+          <li><a href="https://rulecalc.io/es-calc/">España · autónomos</a></li>
+          <li><a href="https://rulecalc.io/pl-ksef/">Polska · KSeF 2.0</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Portale</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">Tutti gli strumenti</a></li>
+          <li><a href="https://rulecalc.io/b2b-calc/">B2B calculators</a></li>
+          <li><a href="https://rulecalc.io/taxcheck-kr/">세금체크 KR</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+          </ul>
+      </div>
+    </div>
+    <p class="foot-note">Strumento gratuito, senza registrazione e senza invio di dati. Stime per il regime forfettario italiano; non sostituiscono la dichiarazione dei redditi.</p>
+  </div>
+  <nav class="rc-legal" data-rc-legal="1" aria-label="Informazioni sul sito" style="margin:18px 0 0;padding-top:12px;font-size:13.5px;line-height:1.9"><a href="https://rulecalc.io/en/about.html">Chi siamo</a> &middot; <a href="https://rulecalc.io/en/terms.html">Termini</a> &middot; <a href="https://rulecalc.io/en/contact.html">Contatti</a></nav>
+<p class="rc-shop" style="margin:16px 0 0;font:inherit;line-height:1.6;opacity:.9"><a href="https://7118239603124.gumroad.com/" target="_blank" rel="sponsored noopener" style="color:inherit">Kit e libri di enigmistica stampabili</a><span style="opacity:.7"> · Gumroad</span></p>
+</footer>
+</body>
+</html>

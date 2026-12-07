@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Tre partite IVA forfettarie, riga per riga: 65.000 €, 85.000 € e il confine dei 100.000 €</title>
+<meta name="description" content="Esempi calcolati del forfettario 2027: consulente in gestione separata, artigiano con e senza riduzione del 35%, professionista tra 85.000 e 100.000 euro con IVA ordinaria. Gli stessi numeri del simulatore, passaggio per passaggio.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#123a6b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123a6b'/%3E%3Ctext x='32' y='45' font-size='30' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='%23fff'%3EFL%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+<style>
+/* guide pages: minimal additions, safe on every subsite */
+.g-hero{padding:34px 0 6px}
+.g-hero h1{font-size:clamp(26px,4.4vw,40px);line-height:1.18;letter-spacing:-.02em;margin:.28em 0 .4em}
+.g-hero .lede{font-size:17px;line-height:1.62;max-width:62ch}
+.g-eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12.5px;font-weight:750;letter-spacing:.06em;text-transform:uppercase;opacity:.85}
+.g-eyebrow .dot{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55;display:inline-block}
+.g-nav{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 4px}
+.g-nav a{display:inline-block;font-size:13px;font-weight:650;text-decoration:none;border:1px solid rgba(128,128,128,.4);border-radius:999px;padding:7px 13px;color:inherit}
+.g-nav a[aria-current="page"]{background:rgba(128,128,128,.14);font-weight:800}
+.g-sec{padding:26px 0 8px;border-top:1px solid rgba(128,128,128,.22);margin-top:26px}
+.g-sec h2{font-size:clamp(21px,3vw,27px);line-height:1.25;letter-spacing:-.01em;margin:0 0 .5em}
+.g-sec h3{font-size:17.5px;margin:1.5em 0 .4em}
+.g-sec p,.g-sec li{line-height:1.72;font-size:16px}
+.g-sec p{margin:.7em 0}
+.g-prose{max-width:74ch}
+.g-tbl{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px}
+.g-tbl th,.g-tbl td{border:1px solid rgba(128,128,128,.32);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.5}
+.g-tbl th{background:rgba(128,128,128,.10);font-weight:750}
+.g-tbl td.r,.g-tbl th.r{text-align:right;font-variant-numeric:tabular-nums}
+.g-tbl-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.g-note{border-left:4px solid currentColor;background:rgba(128,128,128,.07);border-radius:0 10px 10px 0;padding:12px 16px;margin:16px 0;font-size:15px;line-height:1.65}
+.g-kv{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin:14px 0}
+.g-kv>div{border:1px solid rgba(128,128,128,.3);border-radius:12px;padding:12px 14px}
+.g-kv .t{font-size:11.5px;font-weight:750;letter-spacing:.05em;text-transform:uppercase;opacity:.75}
+.g-kv .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.g-kv .n{font-size:12.5px;opacity:.8;margin-top:3px;line-height:1.45}
+.g-faq detail,.g-faq details{border-bottom:1px solid rgba(128,128,128,.25);padding:12px 0}
+.g-faq summary{font-weight:700;cursor:pointer;font-size:16px;line-height:1.45}
+.g-faq details p{margin:.55em 0 0;font-size:15.5px;line-height:1.68}
+.g-src{list-style:none;padding:0;margin:12px 0}
+.g-src li{padding:9px 0 9px 0;border-bottom:1px dashed rgba(128,128,128,.3);font-size:14.5px;line-height:1.6}
+.g-src a{word-break:break-word}
+.g-small{font-size:13px;line-height:1.6;opacity:.82}
+.g-cta{display:inline-block;margin:6px 8px 0 0;padding:11px 18px;border-radius:999px;background:currentColor;text-decoration:none;font-weight:750;font-size:15px}
+.g-cta span{color:#fff;mix-blend-mode:normal}
+.g-step{counter-reset:s;list-style:none;padding:0;margin:12px 0}
+.g-step>li{position:relative;padding:0 0 14px 42px;counter-increment:s;font-size:15.5px;line-height:1.65}
+.g-step>li:before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:rgba(128,128,128,.16);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px}
+.g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
+</style>
+</head>
+<body>
+
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="./"><span class="mark" aria-hidden="true">FL</span> Forfettario Lab</a>
+    <nav class="topnav" aria-label="Navigazione principale">
+      <a href="./#simulatore">Simulatore</a>
+      <a href="./#soglie">Soglie 2027</a>
+      <a href="./#contributi">Contributi</a>
+      <a href="./#coefficienti">Coefficienti</a>
+      <a href="./#perguntas">Domande</a>
+    </nav>
+  </div>
+</header>
+
+
+<main>
+<div class="wrap">
+<section class="g-hero">
+  <span class="g-eyebrow"><span class="dot"></span>Italia · Esempi calcolati · 7 dicembre 2026</span>
+  <h1>Tre partite IVA forfettarie, riga per riga</h1>
+  <p class="lede">I numeri qui sotto escono dallo stesso motore del <a href="./">simulatore</a>, con le soglie 2027 del disegno di legge di bilancio, i contributi INPS 2026 e le addizionali impostate sui valori di partenza (1,23% regionale e 0,8% comunale). Se cambi regione o comune, l'ordine di grandezza resta ma il netto si sposta.</p>
+  <nav class="g-nav" aria-label="Pagine della guida">
+    <a href="./">Simulatore</a>
+    <a href="./forfettario-2027-guida.html">Guida</a>
+    <a href="./forfettario-2027-esempi.html" aria-current="page">Esempi calcolati</a>
+    <a href="./forfettario-2027-domande.html">Domande</a>
+  </nav>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Caso 1 — Consulente, 65.000 € incassati, gestione separata</h2>
+  <p>Attività professionale al coefficiente 78%, nessuna cassa, quindi gestione separata al 26,07%. È il profilo più diffuso tra i freelance e quello in cui i contributi pesano più che in ogni altro caso.</p>
+  <ol class="g-step">
+    <li><b>Reddito forfettario.</b> 65.000 € × 78% = <b>50.700 €</b>.</li>
+    <li><b>Contributi.</b> 50.700 € × 26,07% = <b>13.217,49 €</b>. Sono sotto il massimale di 122.295 €, quindi si applicano per intero.</li>
+    <li><b>Imponibile fiscale.</b> 50.700 € − 13.217,49 € = <b>37.482,51 €</b>. I contributi si deducono dal reddito, non dall'imposta.</li>
+    <li><b>Imposta sostitutiva al 15%.</b> 37.482,51 € × 15% = <b>5.622,38 €</b>.</li>
+    <li><b>Addizionali.</b> 37.482,51 € × (1,23% + 0,8%) = <b>760,89 €</b>.</li>
+    <li><b>Totale trattenute.</b> 13.217,49 + 5.622,38 + 760,89 = <b>19.600,76 €</b>, il 30,2% dei ricavi. Netto: <b>45.399,24 €</b>, cioè 3.783,27 € al mese.</li>
+  </ol>
+  <p>Il punto da guardare è il rapporto tra le due voci: i contributi valgono più del doppio dell'imposta. In gestione separata non c'è una quota fissa, quindi il contributo segue il reddito e un anno scarso non produce un debito contributivo: è la differenza strutturale con artigiani e commercianti.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Caso 2 — Artigiano, 85.000 € incassati, con e senza riduzione</h2>
+  <p>Coefficiente 67% (altre attività economiche), gestione artigiani. Lo stesso identico fatturato dà due netti molto diversi a seconda che si abbia diritto o no alla riduzione del 35% per le nuove attività.</p>
+  <h3>Con la riduzione al 35%</h3>
+  <ol class="g-step">
+    <li><b>Reddito.</b> 85.000 € × 67% = <b>56.950 €</b>.</li>
+    <li><b>Contributi prima della riduzione.</b> Fisso 4.521,36 € + (56.224 € − 18.808 €) × 24% = 4.521,36 + 8.979,84 = 13.501,20 €. Poiché il reddito supera di 726 € la prima fascia, si aggiungono 726 × 25% = 181,50 €, per un totale di <b>13.682,70 €</b>.</li>
+    <li><b>Riduzione del 35%.</b> 13.682,70 € × 65% = <b>8.893,76 €</b>.</li>
+    <li><b>Imponibile.</b> 56.950 € − 8.893,76 € = <b>48.056,24 €</b>.</li>
+    <li><b>Imposta e addizionali.</b> 48.056,24 € × 15% = 7.208,44 €; addizionali 48.056,24 € × 2,03% = 975,54 €.</li>
+    <li><b>Totale e netto.</b> 8.893,76 + 7.208,44 + 975,54 = <b>17.077,73 €</b> (20,1% dei ricavi). Netto <b>67.922,27 €</b>, 5.660,19 € al mese.</li>
+  </ol>
+  <h3>Senza la riduzione</h3>
+  <p>Il contributo resta 13.682,70 €, l'imponibile scende a 43.267,30 €, l'imposta a 6.490,10 € e le addizionali a 878,33 €. Totale trattenute <b>21.051,12 €</b> (24,8%), netto <b>63.948,88 €</b>, 5.329,07 € al mese. <b>La sola riduzione vale 3.973,39 € l'anno</b>, e non c'è modo di recuperarla se i tre anni sono passati.</p>
+  <div class="g-note"><b>Perché l'artigiano paga anche con reddito zero.</b> La quota fissa sul minimale di 18.808 € è dovuta comunque. Con 85.000 € di ricavi la parte fissa è meno di un terzo del contributo, ma con 20.000 € di ricavi diventa quasi tutto: il sistema artigiani non è proporzionale, e per questo il netto di un artigiano con ricavi bassi è molto più compresso di quello di un professionista con gli stessi ricavi.</div>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Caso 3 — Professionista con 92.000 €: forfettario sì, esenzione IVA no</h2>
+  <p>Questo è il caso che nasce dal doppio binario del disegno di legge di bilancio. Con 92.000 € incassati nel 2026, nel 2027 il contribuente resta forfettario per le imposte ma deve applicare l'IVA in fattura.</p>
+  <ol class="g-step">
+    <li><b>Reddito.</b> 92.000 € × 78% = <b>71.760 €</b>.</li>
+    <li><b>Contributi in gestione separata.</b> 71.760 € × 26,07% = <b>18.707,83 €</b>.</li>
+    <li><b>Imponibile.</b> 71.760 − 18.707,83 = <b>53.052,17 €</b>.</li>
+    <li><b>Imposta.</b> 53.052,17 × 15% = <b>7.957,83 €</b>; addizionali 1.076,96 €.</li>
+    <li><b>Totale.</b> 27.742,62 € (30,2%). Netto <b>64.257,38 €</b>, 5.354,78 € al mese.</li>
+  </ol>
+  <p>Il netto è più alto di quello del caso 1 solo perché i ricavi sono più alti: la pressione è identica, 30,2%, perché coefficiente, gestione e aliquota sono gli stessi. La differenza vera è fuori dal conto economico: fatture con IVA, registri, liquidazioni periodiche e dichiarazione IVA, più la detrazione dell'IVA sugli acquisti che prima non c'era. Per un professionista con pochi acquisti è un adempimento in più senza vantaggio economico; per chi compra molto, la detrazione può compensare.</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>I tre casi a confronto</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Profilo</th><th class="r">Ricavi</th><th class="r">Contributi</th><th class="r">Imposta</th><th class="r">Totale</th><th class="r">Netto</th><th class="r">Pressione</th></tr></thead>
+    <tbody>
+      <tr><td>Consulente 78%, gestione separata</td><td class="r">65.000</td><td class="r">13.217</td><td class="r">5.622</td><td class="r">19.601</td><td class="r">45.399</td><td class="r">30,2%</td></tr>
+      <tr><td>Artigiano 67%, con riduzione 35%</td><td class="r">85.000</td><td class="r">8.894</td><td class="r">7.208</td><td class="r">17.078</td><td class="r">67.922</td><td class="r">20,1%</td></tr>
+      <tr><td>Artigiano 67%, senza riduzione</td><td class="r">85.000</td><td class="r">13.683</td><td class="r">6.490</td><td class="r">21.051</td><td class="r">63.949</td><td class="r">24,8%</td></tr>
+      <tr><td>Professionista 78%, 92.000 € (IVA ordinaria)</td><td class="r">92.000</td><td class="r">18.708</td><td class="r">7.958</td><td class="r">27.743</td><td class="r">64.257</td><td class="r">30,2%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">Valori in euro, per anno. Addizionali sui valori di partenza del simulatore (1,23% + 0,8%). Acconti e conguagli non sono inclusi: il netto è quello "a regime".</p>
+</section>
+
+<section class="g-sec g-prose">
+  <h2>Il quarto caso che nessuno simula: sopra i 100.000 €</h2>
+  <p>Con 115.500 € incassati nel 2027 e un coefficiente del 78%, il simulatore dà reddito 90.090 €, contributi 23.486,46 €, imposta 9.990,53 € e netto 80.670,95 €. Ma il verdetto cambia: <b>fuori dal forfettario</b>, perché superare i 115.000 € nel corso dell'anno fa cessare il regime già dall'anno stesso ai fini delle imposte. Tra 100.001 e 115.000 € si resta forfettari sul reddito ma con IVA ordinaria. In entrambi i casi il conto del simulatore serve a capire quanto costa la soglia, non a giustificare la permanenza nel regime.</p>
+  <p>Per il tuo caso, parti dal <a href="./">simulatore</a> e cambia un parametro alla volta: prima il coefficiente, poi la gestione, poi l'aliquota. Le <a href="./forfettario-2027-domande.html">domande frequenti</a> spiegano i passaggi che il calcolo non mostra.</p>
+</section>
+</div>
+</main>
+
+
+
+<section class="section rc-method" id="rc-method">
+  <h2>Come si calcola e cosa non comprende</h2>
+  <p><b>Imposta sostitutiva = ricavi × coefficiente di redditività × aliquota</b> (15%, oppure 5% per i primi cinque anni), al netto dei contributi versati. Il simulatore confronta la soglia IVA di 85.000 € con quella delle imposte a 100.000 € e l'uscita dal regime a 115.000 €.</p><ul><li>Il coefficiente di redditività dipende dal codice ATECO: qui si usa quello della categoria che selezioni.</li><li>I contributi INPS a gestione separata sono calcolati con l'aliquota 2026 e la riduzione per i nuovi iscritti, dove applicabile.</li><li>Non sono inclusi acconti, addizionali regionali e comunali, cassa previdenziale professionale né altre imposte: il netto in tasca è una stima.</li><li>Superare le soglie ha effetti diversi su IVA e imposte: verifica la data di superamento e il comportamento da tenere con il tuo consulente.</li></ul>
+</section>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>Forfettario Lab</h4>
+        <ul>
+          <li><a href="#simulatore">Simulatore forfettario 2027</a></li>
+          <li><a href="#soglie">Soglie 85.000 / 100.000 €</a></li>
+          <li><a href="#contributi">Contributi INPS 2026</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Altri strumenti gratuiti</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/pt-calc/">Portugal · IRS Jovem 2026</a></li>
+          <li><a href="https://rulecalc.io/fr-calc/">France · Chiffre Lab</a></li>
+          <li><a href="https://rulecalc.io/de-rechner/">Deutschland · Kleinunternehmer</a></li>
+          <li><a href="https://rulecalc.io/es-calc/">España · autónomos</a></li>
+          <li><a href="https://rulecalc.io/pl-ksef/">Polska · KSeF 2.0</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Portale</h4>
+        <ul>
+          <li><a href="https://rulecalc.io/">Tutti gli strumenti</a></li>
+          <li><a href="https://rulecalc.io/b2b-calc/">B2B calculators</a></li>
+          <li><a href="https://rulecalc.io/taxcheck-kr/">세금체크 KR</a></li>
+                    <li><a href="privacy.html">Privacy</a></li>
+          </ul>
+      </div>
+    </div>
+    <p class="foot-note">Strumento gratuito, senza registrazione e senza invio di dati. Stime per il regime forfettario italiano; non sostituiscono la dichiarazione dei redditi.</p>
+  </div>
+  <nav class="rc-legal" data-rc-legal="1" aria-label="Informazioni sul sito" style="margin:18px 0 0;padding-top:12px;font-size:13.5px;line-height:1.9"><a href="https://rulecalc.io/en/about.html">Chi siamo</a> &middot; <a href="https://rulecalc.io/en/terms.html">Termini</a> &middot; <a href="https://rulecalc.io/en/contact.html">Contatti</a></nav>
+<p class="rc-shop" style="margin:16px 0 0;font:inherit;line-height:1.6;opacity:.9"><a href="https://7118239603124.gumroad.com/" target="_blank" rel="sponsored noopener" style="color:inherit">Kit e libri di enigmistica stampabili</a><span style="opacity:.7"> · Gumroad</span></p>
+</footer>
+</body>
+</html>
