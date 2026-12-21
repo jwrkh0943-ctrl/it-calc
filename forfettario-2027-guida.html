@@ -54,6 +54,23 @@
 .g-calc{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(128,128,128,.4);border-radius:10px;padding:9px 14px;text-decoration:none;color:inherit;font-weight:700;font-size:15px;margin:14px 0}
 </style>
 <script async src="https://rulecalc.io/ga4.js"></script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"Le soglie del 2027 sono già in vigore?","acceptedAnswer":{"@type":"Answer","text":"No. Il nuovo Testo unico (d.lgs. 117/2026) è già legge e si applica dal 1° gennaio 2027, ma le soglie a 100.000 euro per le imposte e 115.000 euro per l'uscita immediata stanno nel disegno di legge di bilancio 2027 (A.C. 3174, poi 3174-bis), in esame in Commissione alla Camera. Fino all'approvazione definitiva valgono le soglie attuali: 85.000 euro di accesso e permanenza, 100.000 euro di uscita immediata. Il testo può cambiare durante l'iter, compresa la numerazione degli articoli."}},
+    {"@type":"Question","name":"Cosa succede se nel 2026 incasso 90.000 euro?","acceptedAnswer":{"@type":"Answer","text":"Se il disegno di legge passa così com'è, nel 2027 resti forfettario ai fini delle imposte sui redditi (la soglia è 100.000 euro), ma per l'IVA non hai più l'esonero perché la soglia IVA resta a 85.000 euro. In pratica: imposta sostitutiva al 15% sul reddito forfettario, fatture con IVA, liquidazioni periodiche e dichiarazione IVA. È il caso che il simulatore segnala come Forfettario + IVA ordinaria."}},
+    {"@type":"Question","name":"Quando si esce dal forfettario nel corso dell'anno?","acceptedAnswer":{"@type":"Answer","text":"Il superamento della soglia ordinaria produce effetti dall'anno successivo: chi incassa 95.000 euro nel 2027 resta forfettario per tutto il 2027 e ne esce nel 2028. L'uscita nello stesso anno scatta solo oltre la soglia di fuoriuscita immediata: 100.000 euro per l'IVA e, con il disegno di legge, 115.000 euro per le imposte sui redditi. Tra 100.001 e 115.000 euro si resta quindi forfettari sul reddito dell'anno, ma dal 1° gennaio successivo si è fuori anche per le imposte, perché i ricavi hanno superato il limite di accesso."}},
+    {"@type":"Question","name":"Perché con lo stesso fatturato due forfettari pagano cifre diverse?","acceptedAnswer":{"@type":"Answer","text":"Per tre motivi che si sommano: il coefficiente di redditività (40% per il commercio, 78% per le professioni, 86% per costruzioni e immobiliare), la gestione previdenziale (gestione separata al 26,07%, artigiani al 24% con contributo fisso, commercianti al 24,48%, cassa professionale con la propria aliquota) e le addizionali regionali e comunali. Due partite IVA con 65.000 euro di ricavi possono avere netti che differiscono di migliaia di euro senza che nessuno dei due stia sbagliando."}},
+    {"@type":"Question","name":"Conta la fattura emessa o l'incasso?","acceptedAnswer":{"@type":"Answer","text":"L'incasso. Il forfettario è un regime di cassa: conta il compenso percepito nell'anno, non la fattura emessa. Una fattura di dicembre pagata a gennaio sposta i ricavi all'anno dopo, e quindi sposta il reddito, l'imposta e anche la verifica delle soglie. È una delle poche leve legittime di pianificazione, ma va gestita con il cliente, non con la data della fattura."}},
+    {"@type":"Question","name":"Quali redditi escludono dal forfettario?","acceptedAnswer":{"@type":"Answer","text":"I requisiti di accesso comprendono il limite di 20.000 euro lordi di spese per lavoro dipendente, collaborazioni e lavoro accessorio, e un limite ai redditi da lavoro dipendente o assimilati: 30.000 euro nel 2026, elevati a 35.000 euro per il 2027 dal disegno di legge di bilancio. Restano poi i requisiti soggettivi — non essere società, non esercitare attività in forma associata, non avere un'attività prevalente in un altro regime — e il limite di 85.000 euro (100.000 con la manovra) verificato sull'anno precedente."}},
+    {"@type":"Question","name":"Come funzionano acconti e saldo?","acceptedAnswer":{"@type":"Answer","text":"Il forfettario versa un acconto a giugno e un secondo acconto a novembre, ciascuno pari al 50% dell'imposta del periodo precedente per i ricavi fino a 120.000 euro, e il saldo a giugno dell'anno successivo. Chi apre la partita IVA non versa acconti nel primo anno. Il simulatore calcola il netto a regime: in un anno di avvio con ricavi bassi il netto reale è più alto, perché l'imposta arriva solo l'anno dopo."}},
+    {"@type":"Question","name":"Il regime forfettario conviene ancora con il nuovo TUIR?","acceptedAnswer":{"@type":"Answer","text":"La fisionomia non cambia: coefficienti, 15%, deduzione dei contributi, addizionali. Cambia il contenitore normativo e, se il disegno di legge passa, la soglia. Il confronto corretto è con il regime ordinario in contabilità semplificata, tenendo conto che il forfettario non permette di dedurre i costi reali: chi ha un coefficiente alto e costi effettivi superiori alla quota forfettaria riconosciuta ci perde, e la soglia più alta non cambia questo calcolo."}},
+    {"@type":"Question","name":"Chi ha una cassa professionale come calcola i contributi?","acceptedAnswer":{"@type":"Answer","text":"Con l'aliquota della propria cassa, non con il 26,07% della gestione separata. Il simulatore ha un campo dedicato (cassa con percentuale libera) proprio perché le aliquote variano da cassa a cassa e comprendono spesso contributi fissi e misure assistenziali: inserisci l'aliquota complessiva indicata dalla tua cassa per l'anno di riferimento, e ricorda che la deduzione dal reddito segue i contributi effettivamente versati."}}
+  ]
+}
+</script>
 </head>
 <body>
 
@@ -81,8 +98,6 @@
   <nav class="g-nav" aria-label="Pagine della guida">
     <a href="./">Simulatore</a>
     <a href="./forfettario-2027-guida.html" aria-current="page">Guida</a>
-    <a href="./forfettario-2027-esempi.html">Esempi calcolati</a>
-    <a href="./forfettario-2027-domande.html">Domande</a>
   </nav>
 </section>
 
@@ -145,7 +160,116 @@
 
 <section class="g-sec g-prose" id="link">
   <h2>Fai la tua simulazione</h2>
-  <p>Il <a href="./">simulatore</a> chiede ricavi, coefficiente, gestione previdenziale e aliquota, e restituisce reddito forfettario, contributi, imposta, addizionali, netto mensile e pressione fiscale complessiva. Segnala anche lo stato rispetto alle soglie: esenzione IVA, forfettario con IVA ordinaria, oppure fuori dal regime. Gli <a href="./forfettario-2027-esempi.html">esempi calcolati</a> mostrano tre casi reali riga per riga, e le <a href="./forfettario-2027-domande.html">domande frequenti</a> coprono i dubbi che restano.</p>
+  <p>Il <a href="./">simulatore</a> chiede ricavi, coefficiente, gestione previdenziale e aliquota, e restituisce reddito forfettario, contributi, imposta, addizionali, netto mensile e pressione fiscale complessiva. Segnala anche lo stato rispetto alle soglie: esenzione IVA, forfettario con IVA ordinaria, oppure fuori dal regime. Glimostrano tre casi reali riga per riga, e lecoprono i dubbi che restano.</p>
+</section>
+
+
+<!-- Stage2 merge: it-calc/forfettario-2027-esempi.html -->
+<div id="examples">
+<section class="g-sec g-prose">
+  <h2>Caso 1 — Consulente, 65.000 € incassati, gestione separata</h2>
+  <p>Attività professionale al coefficiente 78%, nessuna cassa, quindi gestione separata al 26,07%. È il profilo più diffuso tra i freelance e quello in cui i contributi pesano più che in ogni altro caso.</p>
+  <ol class="g-step">
+    <li><b>Reddito forfettario.</b> 65.000 € × 78% = <b>50.700 €</b>.</li>
+    <li><b>Contributi.</b> 50.700 € × 26,07% = <b>13.217,49 €</b>. Sono sotto il massimale di 122.295 €, quindi si applicano per intero.</li>
+    <li><b>Imponibile fiscale.</b> 50.700 € − 13.217,49 € = <b>37.482,51 €</b>. I contributi si deducono dal reddito, non dall'imposta.</li>
+    <li><b>Imposta sostitutiva al 15%.</b> 37.482,51 € × 15% = <b>5.622,38 €</b>.</li>
+    <li><b>Addizionali.</b> 37.482,51 € × (1,23% + 0,8%) = <b>760,89 €</b>.</li>
+    <li><b>Totale trattenute.</b> 13.217,49 + 5.622,38 + 760,89 = <b>19.600,76 €</b>, il 30,2% dei ricavi. Netto: <b>45.399,24 €</b>, cioè 3.783,27 € al mese.</li>
+  </ol>
+  <p>Il punto da guardare è il rapporto tra le due voci: i contributi valgono più del doppio dell'imposta. In gestione separata non c'è una quota fissa, quindi il contributo segue il reddito e un anno scarso non produce un debito contributivo: è la differenza strutturale con artigiani e commercianti.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Caso 2 — Artigiano, 85.000 € incassati, con e senza riduzione</h2>
+  <p>Coefficiente 67% (altre attività economiche), gestione artigiani. Lo stesso identico fatturato dà due netti molto diversi a seconda che si abbia diritto o no alla riduzione del 35% per le nuove attività.</p>
+  <h3>Con la riduzione al 35%</h3>
+  <ol class="g-step">
+    <li><b>Reddito.</b> 85.000 € × 67% = <b>56.950 €</b>.</li>
+    <li><b>Contributi prima della riduzione.</b> Fisso 4.521,36 € + (56.224 € − 18.808 €) × 24% = 4.521,36 + 8.979,84 = 13.501,20 €. Poiché il reddito supera di 726 € la prima fascia, si aggiungono 726 × 25% = 181,50 €, per un totale di <b>13.682,70 €</b>.</li>
+    <li><b>Riduzione del 35%.</b> 13.682,70 € × 65% = <b>8.893,76 €</b>.</li>
+    <li><b>Imponibile.</b> 56.950 € − 8.893,76 € = <b>48.056,24 €</b>.</li>
+    <li><b>Imposta e addizionali.</b> 48.056,24 € × 15% = 7.208,44 €; addizionali 48.056,24 € × 2,03% = 975,54 €.</li>
+    <li><b>Totale e netto.</b> 8.893,76 + 7.208,44 + 975,54 = <b>17.077,73 €</b> (20,1% dei ricavi). Netto <b>67.922,27 €</b>, 5.660,19 € al mese.</li>
+  </ol>
+  <h3>Senza la riduzione</h3>
+  <p>Il contributo resta 13.682,70 €, l'imponibile scende a 43.267,30 €, l'imposta a 6.490,10 € e le addizionali a 878,33 €. Totale trattenute <b>21.051,12 €</b> (24,8%), netto <b>63.948,88 €</b>, 5.329,07 € al mese. <b>La sola riduzione vale 3.973,39 € l'anno</b>, e non c'è modo di recuperarla se i tre anni sono passati.</p>
+  <div class="g-note"><b>Perché l'artigiano paga anche con reddito zero.</b> La quota fissa sul minimale di 18.808 € è dovuta comunque. Con 85.000 € di ricavi la parte fissa è meno di un terzo del contributo, ma con 20.000 € di ricavi diventa quasi tutto: il sistema artigiani non è proporzionale, e per questo il netto di un artigiano con ricavi bassi è molto più compresso di quello di un professionista con gli stessi ricavi.</div>
+</section>
+<section class="g-sec g-prose">
+  <h2>Caso 3 — Professionista con 92.000 €: forfettario sì, esenzione IVA no</h2>
+  <p>Questo è il caso che nasce dal doppio binario del disegno di legge di bilancio. Con 92.000 € incassati nel 2026, nel 2027 il contribuente resta forfettario per le imposte ma deve applicare l'IVA in fattura.</p>
+  <ol class="g-step">
+    <li><b>Reddito.</b> 92.000 € × 78% = <b>71.760 €</b>.</li>
+    <li><b>Contributi in gestione separata.</b> 71.760 € × 26,07% = <b>18.707,83 €</b>.</li>
+    <li><b>Imponibile.</b> 71.760 − 18.707,83 = <b>53.052,17 €</b>.</li>
+    <li><b>Imposta.</b> 53.052,17 × 15% = <b>7.957,83 €</b>; addizionali 1.076,96 €.</li>
+    <li><b>Totale.</b> 27.742,62 € (30,2%). Netto <b>64.257,38 €</b>, 5.354,78 € al mese.</li>
+  </ol>
+  <p>Il netto è più alto di quello del caso 1 solo perché i ricavi sono più alti: la pressione è identica, 30,2%, perché coefficiente, gestione e aliquota sono gli stessi. La differenza vera è fuori dal conto economico: fatture con IVA, registri, liquidazioni periodiche e dichiarazione IVA, più la detrazione dell'IVA sugli acquisti che prima non c'era. Per un professionista con pochi acquisti è un adempimento in più senza vantaggio economico; per chi compra molto, la detrazione può compensare.</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>I tre casi a confronto</h2>
+  <div class="g-tbl-wrap"><table class="g-tbl">
+    <thead><tr><th>Profilo</th><th class="r">Ricavi</th><th class="r">Contributi</th><th class="r">Imposta</th><th class="r">Totale</th><th class="r">Netto</th><th class="r">Pressione</th></tr></thead>
+    <tbody>
+      <tr><td>Consulente 78%, gestione separata</td><td class="r">65.000</td><td class="r">13.217</td><td class="r">5.622</td><td class="r">19.601</td><td class="r">45.399</td><td class="r">30,2%</td></tr>
+      <tr><td>Artigiano 67%, con riduzione 35%</td><td class="r">85.000</td><td class="r">8.894</td><td class="r">7.208</td><td class="r">17.078</td><td class="r">67.922</td><td class="r">20,1%</td></tr>
+      <tr><td>Artigiano 67%, senza riduzione</td><td class="r">85.000</td><td class="r">13.683</td><td class="r">6.490</td><td class="r">21.051</td><td class="r">63.949</td><td class="r">24,8%</td></tr>
+      <tr><td>Professionista 78%, 92.000 € (IVA ordinaria)</td><td class="r">92.000</td><td class="r">18.708</td><td class="r">7.958</td><td class="r">27.743</td><td class="r">64.257</td><td class="r">30,2%</td></tr>
+    </tbody>
+  </table></div>
+  <p class="g-small">Valori in euro, per anno. Addizionali sui valori di partenza del simulatore (1,23% + 0,8%). Acconti e conguagli non sono inclusi: il netto è quello "a regime".</p>
+</section>
+<section class="g-sec g-prose">
+  <h2>Il quarto caso che nessuno simula: sopra i 100.000 €</h2>
+  <p>Con 115.500 € incassati nel 2027 e un coefficiente del 78%, il simulatore dà reddito 90.090 €, contributi 23.486,46 €, imposta 9.990,53 € e netto 80.670,95 €. Ma il verdetto cambia: <b>fuori dal forfettario</b>, perché superare i 115.000 € nel corso dell'anno fa cessare il regime già dall'anno stesso ai fini delle imposte. Tra 100.001 e 115.000 € si resta forfettari sul reddito ma con IVA ordinaria. In entrambi i casi il conto del simulatore serve a capire quanto costa la soglia, non a giustificare la permanenza nel regime.</p>
+  <p>Per il tuo caso, parti dal <a href="./">simulatore</a> e cambia un parametro alla volta: prima il coefficiente, poi la gestione, poi l'aliquota. Le <a href="#faq">domande frequenti</a> spiegano i passaggi che il calcolo non mostra.</p>
+</section>
+</div>
+
+<!-- Stage2 merge: it-calc/forfettario-2027-domande.html -->
+<section class="g-sec g-prose g-faq" id="faq">
+  <h2>Domande frequenti</h2>
+
+  <details open><summary>Le soglie del 2027 sono già in vigore?</summary>
+    <p>No. Il nuovo Testo unico (d.lgs. 117/2026) è già legge e si applica dal 1° gennaio 2027, ma le soglie a 100.000 euro per le imposte e 115.000 euro per l'uscita immediata stanno nel disegno di legge di bilancio 2027 (A.C. 3174, poi 3174-bis), in esame in Commissione alla Camera. Fino all'approvazione definitiva valgono le soglie attuali: 85.000 euro di accesso e permanenza, 100.000 euro di uscita immediata. Il testo può cambiare durante l'iter, compresa la numerazione degli articoli.</p>
+  </details>
+
+  <details><summary>Cosa succede se nel 2026 incasso 90.000 euro?</summary>
+    <p>Se il disegno di legge passa così com'è, nel 2027 resti forfettario ai fini delle imposte sui redditi (la soglia è 100.000 euro), ma per l'IVA non hai più l'esonero perché la soglia IVA resta a 85.000 euro. In pratica: imposta sostitutiva al 15% sul reddito forfettario, fatture con IVA, liquidazioni periodiche e dichiarazione IVA. È il caso che il simulatore segnala come "Forfettario + IVA ordinaria".</p>
+  </details>
+
+  <details><summary>Quando si esce dal forfettario nel corso dell'anno?</summary>
+    <p>Il superamento della soglia ordinaria produce effetti dall'anno successivo: chi incassa 95.000 euro nel 2027 resta forfettario per tutto il 2027 e ne esce nel 2028. L'uscita nello stesso anno scatta solo oltre la soglia di fuoriuscita immediata: 100.000 euro per l'IVA e, con il disegno di legge, 115.000 euro per le imposte sui redditi. Tra 100.001 e 115.000 euro si resta quindi forfettari sul reddito dell'anno, ma dal 1° gennaio successivo si è fuori anche per le imposte, perché i ricavi hanno superato il limite di accesso.</p>
+  </details>
+
+  <details><summary>Perché con lo stesso fatturato due forfettari pagano cifre diverse?</summary>
+    <p>Per tre motivi che si sommano: il coefficiente di redditività (40% per il commercio, 78% per le professioni, 86% per costruzioni e immobiliare), la gestione previdenziale (gestione separata al 26,07%, artigiani al 24% con contributo fisso, commercianti al 24,48%, cassa professionale con la propria aliquota) e le addizionali regionali e comunali. Due partite IVA con 65.000 euro di ricavi possono avere netti che differiscono di migliaia di euro senza che nessuno dei due stia sbagliando.</p>
+  </details>
+
+  <details><summary>Conta la fattura emessa o l'incasso?</summary>
+    <p>L'incasso. Il forfettario è un regime di cassa: conta il compenso percepito nell'anno, non la fattura emessa. Una fattura di dicembre pagata a gennaio sposta i ricavi all'anno dopo, e quindi sposta il reddito, l'imposta e anche la verifica delle soglie. È una delle poche leve legittime di pianificazione, ma va gestita con il cliente, non con la data della fattura.</p>
+  </details>
+
+  <details><summary>Quali redditi escludono dal forfettario?</summary>
+    <p>I requisiti di accesso comprendono il limite di 20.000 euro lordi di spese per lavoro dipendente, collaborazioni e lavoro accessorio, e un limite ai redditi da lavoro dipendente o assimilati: 30.000 euro nel 2026, elevati a 35.000 euro per il 2027 dal disegno di legge di bilancio. Restano poi i requisiti soggettivi — non essere società, non esercitare attività in forma associata, non avere un'attività prevalente in un altro regime — e il limite di 85.000 euro (100.000 con la manovra) verificato sull'anno precedente.</p>
+  </details>
+
+  <details><summary>Come funzionano acconti e saldo?</summary>
+    <p>Il forfettario versa un acconto a giugno e un secondo acconto a novembre, ciascuno pari al 50% dell'imposta del periodo precedente per i ricavi fino a 120.000 euro, e il saldo a giugno dell'anno successivo. Chi apre la partita IVA non versa acconti nel primo anno. Il simulatore calcola il netto "a regime": in un anno di avvio con ricavi bassi il netto reale è più alto, perché l'imposta arriva solo l'anno dopo.</p>
+  </details>
+
+  <details><summary>Il regime forfettario conviene ancora con il nuovo TUIR?</summary>
+    <p>La fisionomia non cambia: coefficienti, 15%, deduzione dei contributi, addizionali. Cambia il contenitore normativo e, se il disegno di legge passa, la soglia. Il confronto corretto è con il regime ordinario in contabilità semplificata, tenendo conto che il forfettario non permette di dedurre i costi reali: chi ha un coefficiente alto e costi effettivi superiori alla quota forfettaria riconosciuta ci perde, e la soglia più alta non cambia questo calcolo.</p>
+  </details>
+
+  <details><summary>Chi ha una cassa professionale come calcola i contributi?</summary>
+    <p>Con l'aliquota della propria cassa, non con il 26,07% della gestione separata. Il simulatore ha un campo dedicato ("cassa" con percentuale libera) proprio perché le aliquote variano da cassa a cassa e comprendono spesso contributi fissi e misure assistenziali: inserisci l'aliquota complessiva indicata dalla tua cassa per l'anno di riferimento, e ricorda che la deduzione dal reddito segue i contributi effettivamente versati.</p>
+  </details>
+</section>
+<section class="g-sec g-prose">
+  <h2>Da dove partire</h2>
+  <p>Se hai già i numeri, il <a href="./">simulatore</a> ti dà reddito, contributi, imposta, addizionali e netto mensile in un passaggio. Se vuoi vedere come si costruiscono quei numeri, i tre <a href="#examples">esempi calcolati</a> seguono ogni riga; se ti serve il quadro normativo e le fonti, la <a href="./forfettario-2027-guida.html">guida</a> le raccoglie tutte, comprese le circolari INPS del 2026.</p>
 </section>
 
 <section class="g-sec g-prose" id="fonti">
